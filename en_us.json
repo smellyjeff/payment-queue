@@ -1,0 +1,9 @@
+{
+	"key.category.paymentqueue.main": "Payment Queue",
+	"key.paymentqueue.next": "Next Payment",
+	"key.paymentqueue.previous": "Previous Payment",
+	"key.paymentqueue.clear": "Clear Queue",
+	"key.paymentqueue.toggle_queue": "Toggle Queue Box",
+	"key.paymentqueue.reset_session": "Reset Session",
+	"key.paymentqueue.settings": "Open Settings"
+}

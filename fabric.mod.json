@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "paymentqueue",
+	"version": "${version}",
+	"name": "Payment Queue",
+	"description": "Session profit tracker and a payment queue box for /pay gambling. Client-side only: it reads chat and shows information, it never sends money or commands for you.",
+	"authors": [],
+	"contact": {},
+	"license": "All-Rights-Reserved",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.paymentqueue.PaymentQueueMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.17.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
